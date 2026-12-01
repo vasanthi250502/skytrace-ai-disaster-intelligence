@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Runtime uploads & local analysis store
+data/uploads/*
+data/analyses.json
+!data/.gitkeep
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
